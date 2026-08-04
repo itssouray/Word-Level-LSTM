@@ -29,7 +29,7 @@ The goal of this project is to explore and implement the core mathematical and a
     * [train.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/lstm/train.py): Preprocessing, embedding lookup, and training loop.
     * [inference.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/lstm/inference.py): Text generator script using custom prompt inputs.
   * **[data/](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/data)** — Text Pipeline
-    * [load_text.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/data/load_text.py): Text loader.
+    * [load_text.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/data/load_text.py): Text loader
     * [clean_text.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/data/clean_text.py): Removes Gutenberg headers/footers, strips illustrations, and normalizes text.
     * [tokenizer.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/data/tokenizer.py): Tokenizes string streams into word tokens.
     * [vocabulary.py](file:///home/sourav/Program/backup-sourav/programe/AI/LSTM/wordPrediction/src/data/vocabulary.py): Mappings between words and unique integer tokens.
